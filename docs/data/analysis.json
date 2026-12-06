@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T01:32:59.541695+00:00",
+  "generated_at": "2026-12-06T13:03:06.268392+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.132,
+    "market_sentiment_score": -0.141,
     "label_distribution": {
-      "neutral": 26,
-      "bullish": 13,
-      "bearish": 31
+      "bearish": 33,
+      "neutral": 24,
+      "bullish": 13
     },
     "top_coins": [
       {
@@ -35,8 +35,8 @@
         "mentions": 3
       },
       {
-        "coin": "SOL",
-        "mentions": 3
+        "coin": "MATIC",
+        "mentions": 2
       },
       {
         "coin": "ADA",
@@ -47,7 +47,7 @@
         "mentions": 2
       },
       {
-        "coin": "Ethereum",
+        "coin": "SOL",
         "mentions": 2
       }
     ],
@@ -58,11 +58,11 @@
       },
       {
         "topic": "pos",
-        "mentions": 22
+        "mentions": 23
       },
       {
         "topic": "sec",
-        "mentions": 14
+        "mentions": 12
       },
       {
         "topic": "exchange",
@@ -77,8 +77,8 @@
         "mentions": 3
       },
       {
-        "topic": "fed",
-        "mentions": 3
+        "topic": "regulation",
+        "mentions": 2
       },
       {
         "topic": "miner",
@@ -89,12 +89,79 @@
         "mentions": 2
       },
       {
-        "topic": "etf",
+        "topic": "fed",
         "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "Decrypt",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "published_at": "2026-12-06T11:37:58+00:00",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "losses"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "pos"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T10:40:00+00:00",
+      "summary": "Regulations went into effect last December to address concerns about children’s health.",
+      "sentiment": {
+        "score": -3,
+        "normalized": -0.375,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "ban",
+          "concerns"
+        ]
+      },
+      "coins": [],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T07:40:00+00:00",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "MATIC",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "pos"
+      ]
+    },
     {
       "source": "The Block",
       "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
@@ -1142,77 +1209,6 @@
         "OP"
       ],
       "topics": []
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-      "published_at": "2026-12-04T18:44:59+00:00",
-      "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-      "sentiment": {
-        "score": -5,
-        "normalized": -0.625,
-        "label": "bearish",
-        "positive_hits": [
-          "all-time high"
-        ],
-        "negative_hits": [
-          "crashes",
-          "fear",
-          "fears",
-          "lost"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "macro",
-        "sec"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-      "published_at": "2026-12-04T18:22:11+00:00",
-      "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "risks"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
-      "url": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
-      "published_at": "2026-12-04T18:22:08+00:00",
-      "summary": "&#9654;Bitcoin Magazine\n\nCryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan\nBitcoin isn't behind on quantum, says Adam Back: \"So it means that Bitcoin is actually kind of at the forefront.\nThis post Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "ADA"
-      ],
-      "topics": [
-        "pos"
-      ]
     }
   ]
 }
