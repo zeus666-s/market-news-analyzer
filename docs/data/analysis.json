@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-06T13:03:06.268392+00:00",
+  "generated_at": "2026-12-06T22:41:59.879649+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.141,
+    "market_sentiment_score": -0.134,
     "label_distribution": {
-      "bearish": 33,
-      "neutral": 24,
-      "bullish": 13
+      "bullish": 12,
+      "neutral": 28,
+      "bearish": 30
     },
     "top_coins": [
       {
         "coin": "Bitcoin",
-        "mentions": 41
+        "mentions": 39
       },
       {
         "coin": "OP",
-        "mentions": 22
+        "mentions": 21
       },
       {
         "coin": "BTC",
@@ -24,77 +24,394 @@
       },
       {
         "coin": "ETH",
+        "mentions": 5
+      },
+      {
+        "coin": "Near",
         "mentions": 4
+      },
+      {
+        "coin": "Ethereum",
+        "mentions": 3
+      },
+      {
+        "coin": "SOL",
+        "mentions": 3
       },
       {
         "coin": "Binance",
         "mentions": 3
       },
       {
-        "coin": "Near",
-        "mentions": 3
+        "coin": "APT",
+        "mentions": 2
       },
       {
         "coin": "MATIC",
-        "mentions": 2
-      },
-      {
-        "coin": "ADA",
-        "mentions": 2
-      },
-      {
-        "coin": "FIL",
-        "mentions": 2
-      },
-      {
-        "coin": "SOL",
         "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 30
+        "mentions": 33
       },
       {
         "topic": "pos",
-        "mentions": 23
+        "mentions": 20
       },
       {
         "topic": "sec",
-        "mentions": 12
+        "mentions": 13
       },
       {
         "topic": "exchange",
         "mentions": 5
       },
       {
-        "topic": "cftc",
+        "topic": "pow",
         "mentions": 4
       },
       {
-        "topic": "pow",
+        "topic": "cftc",
         "mentions": 3
+      },
+      {
+        "topic": "defi",
+        "mentions": 2
       },
       {
         "topic": "regulation",
         "mentions": 2
       },
       {
-        "topic": "miner",
-        "mentions": 2
-      },
-      {
-        "topic": "wallet",
-        "mentions": 2
-      },
-      {
         "topic": "fed",
+        "mentions": 2
+      },
+      {
+        "topic": "etf",
         "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "The Block",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "published_at": "2026-12-06T22:39:01+00:00",
+      "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+      "sentiment": {
+        "score": 2,
+        "normalized": 0.25,
+        "label": "bullish",
+        "positive_hits": [
+          "buys",
+          "secure"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "sec"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "published_at": "2026-12-06T21:53:21+00:00",
+      "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "pow"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "published_at": "2026-12-06T20:13:40+00:00",
+      "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Ethereum",
+        "ETH"
+      ],
+      "topics": [
+        "ai",
+        "validator",
+        "validators"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "published_at": "2026-12-06T19:30:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+      "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+      "published_at": "2026-12-06T18:00:00+00:00",
+      "summary": "Bitcoin Magazine\n\n&#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears\nThe \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin.\nThis post &#8216;Rich Dad Poor Dad&#8217; Author Robert Kiyosaki Dumps Bitcoin Over AI Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "sentiment": {
+        "score": -6,
+        "normalized": -0.75,
+        "label": "bearish",
+        "positive_hits": [
+          "buy"
+        ],
+        "negative_hits": [
+          "dumps",
+          "fears",
+          "hack"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "SOL"
+      ],
+      "topics": [
+        "ai",
+        "pos"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "published_at": "2026-12-06T17:14:44+00:00",
+      "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "weak"
+        ]
+      },
+      "coins": [
+        "Ethereum",
+        "ETH"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "published_at": "2026-12-06T16:31:23+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": -4,
+        "normalized": -0.5,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "collapse",
+          "fear"
+        ]
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": []
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+      "published_at": "2026-12-06T16:09:43+00:00",
+      "summary": "Bitcoin Magazine\n\nBitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000\nThe bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled.\nThis post Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "panic"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "Near"
+      ],
+      "topics": [
+        "pos"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "published_at": "2026-12-06T16:01:03+00:00",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "ETH",
+        "APT",
+        "OP"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "published_at": "2026-12-06T15:18:20+00:00",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Ethereum",
+        "ETH"
+      ],
+      "topics": [
+        "ai",
+        "sec"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T14:20:00+00:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "ai",
+        "dai",
+        "defi",
+        "regulation"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T14:08:00+00:00",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+      "sentiment": {
+        "score": 5,
+        "normalized": 0.625,
+        "label": "bullish",
+        "positive_hits": [
+          "approval",
+          "trust",
+          "wins"
+        ],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "fed"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "published_at": "2026-12-06T14:01:02+00:00",
+      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-06T14:00:00+00:00",
+      "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "defi",
+        "pos"
+      ]
+    },
     {
       "source": "Decrypt",
       "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
@@ -228,7 +545,7 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "published_at": "2026-12-05T17:56:00+00:00",
       "summary": "",
@@ -335,29 +652,6 @@
       "topics": [
         "ai",
         "pow"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-05T14:31:00+00:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "dai",
-        "defi",
-        "regulation"
       ]
     },
     {
@@ -907,308 +1201,6 @@
         "exchange",
         "sec"
       ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-04T21:18:52+00:00",
-      "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "warning",
-          "warns"
-        ]
-      },
-      "coins": [
-        "Binance",
-        "OP"
-      ],
-      "topics": [
-        "pos"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-      "published_at": "2026-12-04T21:05:03+00:00",
-      "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "cftc"
-      ]
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
-      "url": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
-      "published_at": "2026-12-04T20:50:33+00:00",
-      "summary": "&#9654;Bitcoin Magazine\n\nAnalyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K\nBitcoin just hit its lowest level since August 2024.\nThis post Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "risks"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "pos"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-04T20:39:45+00:00",
-      "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "support"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Solana",
-        "SOL"
-      ],
-      "topics": [
-        "memecoin",
-        "rwa"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
-      "published_at": "2026-12-04T20:37:43+00:00",
-      "summary": "Democrats are urging the Trump administration’s top banking regulator to consider revoking World Liberty Financial’s bank charter.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": []
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
-      "url": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
-      "published_at": "2026-12-04T20:27:22+00:00",
-      "summary": "&#9654;Bitcoin Magazine\n\nMark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway\nMark Moss, Founder of Market Disruptors, joins BMTV to separate perception from reality after the NSA's quantum warning sparked a massive leverage liquidation.\nThis post Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway first appeared on Bitcoin Magazine and is written by Patrick Green.",
-      "sentiment": {
-        "score": -3,
-        "normalized": -0.375,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "liquidation",
-          "warning"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "pos",
-        "rwa"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-      "published_at": "2026-12-04T20:22:40+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -6,
-        "normalized": -0.75,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "liquidation",
-          "plunge",
-          "risk"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-04T20:15:03+00:00",
-      "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
-      "sentiment": {
-        "score": -8,
-        "normalized": -1.0,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "collapse",
-          "fears",
-          "fell",
-          "losses"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "exchange",
-        "sec"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-      "published_at": "2026-12-04T20:06:06+00:00",
-      "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-      "sentiment": {
-        "score": -3,
-        "normalized": -0.375,
-        "label": "bearish",
-        "positive_hits": [
-          "buys",
-          "upgrade"
-        ],
-        "negative_hits": [
-          "crashes",
-          "fears"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "etf",
-        "pos"
-      ]
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-      "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-      "published_at": "2026-12-04T19:56:15+00:00",
-      "summary": "Bitcoin Magazine\n\nStandard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears\nStandard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its forecasts through 2030, citing AI and quantum risks to wallets with exposed public keys.\nThis post Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "sentiment": {
-        "score": -3,
-        "normalized": -0.375,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "fears",
-          "risks"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "pos",
-        "wallet"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Token Terminal to acquire Artemis’ crypto data business",
-      "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-04T19:52:10+00:00",
-      "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": [
-        "ai",
-        "pow"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
-      "published_at": "2026-12-04T19:40:40+00:00",
-      "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "upgrades"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Aptos",
-        "APT"
-      ],
-      "topics": [
-        "ai",
-        "sec"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-      "published_at": "2026-12-04T19:15:59+00:00",
-      "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
-      "sentiment": {
-        "score": -6,
-        "normalized": -0.75,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "falls",
-          "fears",
-          "fell",
-          "liquidations"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": []
     }
   ]
 }
