@@ -1,30 +1,26 @@
 {
-  "generated_at": "2026-12-08T23:20:28.389868+00:00",
+  "generated_at": "2026-12-09T10:34:22.195335+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.068,
+    "market_sentiment_score": -0.066,
     "label_distribution": {
-      "neutral": 31,
-      "bullish": 11,
-      "bearish": 28
+      "bearish": 27,
+      "neutral": 32,
+      "bullish": 11
     },
     "top_coins": [
       {
         "coin": "Bitcoin",
-        "mentions": 34
+        "mentions": 36
       },
       {
         "coin": "OP",
-        "mentions": 25
+        "mentions": 27
       },
       {
         "coin": "ETH",
-        "mentions": 7
-      },
-      {
-        "coin": "Near",
-        "mentions": 6
+        "mentions": 8
       },
       {
         "coin": "BTC",
@@ -35,66 +31,680 @@
         "mentions": 5
       },
       {
-        "coin": "UNI",
-        "mentions": 4
+        "coin": "Near",
+        "mentions": 5
       },
       {
         "coin": "Ethereum",
-        "mentions": 2
+        "mentions": 4
       },
       {
         "coin": "Solana",
-        "mentions": 2
+        "mentions": 3
+      },
+      {
+        "coin": "UNI",
+        "mentions": 3
       },
       {
         "coin": "FIL",
-        "mentions": 2
+        "mentions": 1
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 33
+        "mentions": 32
       },
       {
         "topic": "pos",
-        "mentions": 21
+        "mentions": 23
       },
       {
         "topic": "sec",
-        "mentions": 17
+        "mentions": 14
+      },
+      {
+        "topic": "exchange",
+        "mentions": 5
       },
       {
         "topic": "wallet",
-        "mentions": 8
+        "mentions": 5
       },
       {
-        "topic": "stablecoin",
-        "mentions": 5
+        "topic": "lending",
+        "mentions": 4
       },
       {
         "topic": "defi",
         "mentions": 4
       },
       {
-        "topic": "exchange",
-        "mentions": 4
-      },
-      {
         "topic": "fed",
-        "mentions": 4
-      },
-      {
-        "topic": "usdt",
         "mentions": 3
       },
       {
-        "topic": "lending",
+        "topic": "etf",
+        "mentions": 3
+      },
+      {
+        "topic": "usdt",
         "mentions": 3
       }
     ]
   },
   "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin 'implied volatility' retreats from a panic spike to 170%",
+      "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+      "published_at": "2026-12-09T10:21:15+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "panic"
+        ]
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+      "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+      "published_at": "2026-12-09T10:19:09+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "fed"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T10:01:29+00:00",
+      "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai",
+        "exchange",
+        "onchain"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "published_at": "2026-12-09T09:49:02+00:00",
+      "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "sells"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "FIL",
+        "OP"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "published_at": "2026-12-09T09:16:31+00:00",
+      "summary": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "dai",
+        "etf"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+      "published_at": "2026-12-09T09:01:05+00:00",
+      "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "bridge"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T08:56:39+00:00",
+      "summary": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "secure"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Ethereum",
+        "ETH"
+      ],
+      "topics": [
+        "ai",
+        "sec"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T08:20:00+00:00",
+      "summary": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "recovered"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "etf",
+        "sec"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+      "url": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+      "published_at": "2026-12-09T08:07:41+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "launch"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "XRP"
+      ],
+      "topics": [
+        "lending"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+      "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+      "published_at": "2026-12-09T07:22:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Ethereum",
+        "ETH"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+      "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+      "published_at": "2026-12-09T07:09:51+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "exchange",
+        "miner"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+      "published_at": "2026-12-09T06:53:45+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "bans"
+        ]
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "defi"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T06:00:00+00:00",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "ai",
+        "dai",
+        "defi",
+        "regulation"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T05:44:07+00:00",
+      "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [
+          "launch"
+        ],
+        "negative_hits": [
+          "down"
+        ]
+      },
+      "coins": [
+        "Ethereum",
+        "ETH",
+        "OP"
+      ],
+      "topics": [
+        "pos",
+        "testnet",
+        "validator"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+      "published_at": "2026-12-09T05:25:00+00:00",
+      "summary": "In today's newsletter, Anthropic bans use of Claude to develop new ways to break cryptography; Bitcoin developers outline post-quantum upgrade plans; and more.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": [
+          "bans"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "pos"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+      "url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+      "published_at": "2026-12-09T05:16:10+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": []
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+      "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+      "published_at": "2026-12-09T04:42:33+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "testnet"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+      "url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
+      "published_at": "2026-12-09T04:25:33+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+      "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+      "published_at": "2026-12-09T04:14:28+00:00",
+      "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "selling"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "OP"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+      "url": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+      "published_at": "2026-12-09T04:14:03+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+      "published_at": "2026-12-09T03:29:33+00:00",
+      "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "cftc",
+        "regulation"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+      "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T03:20:41+00:00",
+      "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+      "sentiment": {
+        "score": -3,
+        "normalized": -0.375,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "theft"
+        ]
+      },
+      "coins": [
+        "Solana",
+        "SOL"
+      ],
+      "topics": [
+        "ai",
+        "validator",
+        "validators"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+      "published_at": "2026-12-09T02:17:02+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "pos"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Anthropic restricts frontier AI models from code-breaking research",
+      "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-09T01:27:31+00:00",
+      "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "sec"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+      "published_at": "2026-12-08T23:40:16+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-08T23:35:03+00:00",
+      "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "buy"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "inflation"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+      "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+      "published_at": "2026-12-08T23:23:58+00:00",
+      "summary": "Bitcoin Magazine\n\nGameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost\nGameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed.\nThis post GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "sells"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "SOL",
+        "OP"
+      ],
+      "topics": [
+        "pos"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Whales Have Arrived",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+      "published_at": "2026-12-08T23:15:18+00:00",
+      "summary": "&#9654;Bitcoin Magazine\n\nBitcoin: The Whales Have Arrived\nDid whales really buy the Bitcoin crash?\nThis post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [
+          "buy"
+        ],
+        "negative_hits": [
+          "crash"
+        ]
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "pos"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
@@ -115,29 +725,6 @@
       ],
       "topics": [
         "pos"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T22:34:51+00:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "dai",
-        "defi",
-        "regulation"
       ]
     },
     {
@@ -238,7 +825,7 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
       "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published_at": "2026-12-08T21:19:13+00:00",
       "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
@@ -732,26 +1319,6 @@
       ]
     },
     {
-      "source": "CoinDesk",
-      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-      "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-      "published_at": "2026-12-08T16:30:22+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "warns"
-        ]
-      },
-      "coins": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "source": "Cointelegraph",
       "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
       "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -824,24 +1391,6 @@
       ]
     },
     {
-      "source": "CoinDesk",
-      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-      "published_at": "2026-12-08T15:52:56+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": [
-        "sec"
-      ]
-    },
-    {
       "source": "Bitcoin Magazine",
       "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
       "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
@@ -903,24 +1452,6 @@
       ]
     },
     {
-      "source": "CoinDesk",
-      "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-      "url": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
-      "published_at": "2026-12-08T15:30:25+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": []
-    },
-    {
       "source": "Cointelegraph",
       "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
       "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -940,33 +1471,6 @@
       ],
       "topics": [
         "ai",
-        "sec"
-      ]
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
-      "url": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
-      "published_at": "2026-12-08T15:22:27+00:00",
-      "summary": "Bitcoin Magazine\n\nEmpery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run\nEmpery Digital (EMPD) sold the last of its bitcoin during the week ended Dec. 4 to fund an AI data center investment, the company said in an SEC filing on Monday, ending a treasury strategy that began 17 months ago with a $500 million raise and peaked above 4,000 BTC. The Austin-based company said it [&#8230;]\nThis post Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Dat...",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "sells"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "BTC",
-        "SOL",
-        "FIL"
-      ],
-      "topics": [
-        "ai",
-        "pos",
         "sec"
       ]
     },
@@ -997,82 +1501,6 @@
       ]
     },
     {
-      "source": "The Block",
-      "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
-      "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
-      "published_at": "2026-12-08T14:31:14+00:00",
-      "summary": "Eligible UBS U.S. wealth clients can lend crypto to a Galaxy affiliate for repayment in spot crypto ETP shares.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "FIL"
-      ],
-      "topics": []
-    },
-    {
-      "source": "CoinDesk",
-      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-      "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-      "published_at": "2026-12-08T14:21:33+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": []
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-      "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T14:20:01+00:00",
-      "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
-      "sentiment": {
-        "score": 3,
-        "normalized": 0.375,
-        "label": "bullish",
-        "positive_hits": [
-          "adoption",
-          "upgrade"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": []
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
-      "url": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
-      "published_at": "2026-12-08T14:08:25+00:00",
-      "summary": "Bitcoin Magazine\n\nBlock&#8217;s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner\nBitkey, the bitcoin hardware wallet built by Block (XYZ), said Monday that an attacker gained access to customer order data tied to 8,708 email addresses through AfterShip, a third-party shipping and tracking provider. The company said its app, hardware, wallets and private keys were not affected. The attacker used AfterShip&#8217;s tracking and returns APIs, the [&#8230;]\nThis p...",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "wallet"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
       "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
@@ -1096,95 +1524,6 @@
       ]
     },
     {
-      "source": "CoinDesk",
-      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-      "published_at": "2026-12-08T13:56:53+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "ETH"
-      ],
-      "topics": [
-        "defi",
-        "stablecoin"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Zcash poll sees near-unanimous support for quantum security measures",
-      "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T13:43:40+00:00",
-      "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "support"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Near",
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "mining",
-        "sec"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
-      "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
-      "published_at": "2026-12-08T13:31:02+00:00",
-      "summary": "Explorer covers more than 9,700 stablecoins and tokenized real-world assets across more than 100 blockchain networks in 75 jurisdictions.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "stablecoin"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-      "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T13:30:00+00:00",
-      "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "etf",
-        "interest rate"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
       "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
@@ -1203,197 +1542,6 @@
       ],
       "topics": [
         "etf"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-      "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
-      "published_at": "2026-12-08T13:15:42+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "ban"
-        ]
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "exchange",
-        "pos"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
-      "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
-      "published_at": "2026-12-08T13:12:08+00:00",
-      "summary": "Block’s self-custody wallet unit Bitkey said an attacker accessed 8,708 customer emails through third-party shipping provider AfterShip.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "UNI"
-      ],
-      "topics": [
-        "ai",
-        "wallet"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-      "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-      "published_at": "2026-12-08T13:10:21+00:00",
-      "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "rally"
-        ],
-        "negative_hits": [
-          "losses"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "fed",
-        "inflation"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-      "url": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
-      "published_at": "2026-12-08T12:49:16+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "BTC",
-        "OP"
-      ],
-      "topics": []
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-      "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-      "published_at": "2026-12-08T12:44:07+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "bans"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": []
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T12:33:11+00:00",
-      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
-      "sentiment": {
-        "score": 2,
-        "normalized": 0.25,
-        "label": "bullish",
-        "positive_hits": [
-          "integrate"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Ethereum",
-        "ETH"
-      ],
-      "topics": [
-        "stablecoin"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
-      "url": "https://www.coindesk.com/business/2026/12/08/ubs-taps-galaxy-to-help-wealth-clients-shift-crypto-holdings-into-etps",
-      "published_at": "2026-12-08T12:30:00+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": []
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks",
-      "published_at": "2026-12-08T12:15:00+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": []
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-      "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T12:11:06+00:00",
-      "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
-      "sentiment": {
-        "score": -4,
-        "normalized": -0.5,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "ban",
-          "halt"
-        ]
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -1420,73 +1568,6 @@
       ]
     },
     {
-      "source": "CoinDesk",
-      "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
-      "url": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
-      "published_at": "2026-12-08T11:39:43+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "XRP"
-      ],
-      "topics": [
-        "sec"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
-      "published_at": "2026-12-08T11:37:00+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "fear"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "etf",
-        "fed"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-      "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T11:00:47+00:00",
-      "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
-      "sentiment": {
-        "score": -3,
-        "normalized": -0.375,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "exploit"
-        ]
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "sec"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
       "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
@@ -1507,50 +1588,6 @@
         "ai",
         "pos",
         "wallet"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-      "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-08T10:31:57+00:00",
-      "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "pos"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-      "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-      "published_at": "2026-12-08T10:31:52+00:00",
-      "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "sells"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "SOL"
-      ],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -1616,32 +1653,6 @@
       },
       "coins": [],
       "topics": []
-    },
-    {
-      "source": "Decrypt",
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "published_at": "2026-12-07T20:33:41+00:00",
-      "summary": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "fears"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "BTC",
-        "Binance"
-      ],
-      "topics": [
-        "ai",
-        "sec",
-        "wallet"
-      ]
     }
   ]
 }
