@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T23:51:53.927508+00:00",
+  "generated_at": "2026-12-13T12:37:05.224682+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.08,
+    "market_sentiment_score": -0.091,
     "label_distribution": {
       "neutral": 36,
-      "bearish": 23,
-      "bullish": 11
+      "bearish": 24,
+      "bullish": 10
     },
     "top_coins": [
       {
@@ -16,19 +16,31 @@
       },
       {
         "coin": "OP",
-        "mentions": 17
+        "mentions": 15
       },
       {
         "coin": "Near",
         "mentions": 7
       },
       {
+        "coin": "SOL",
+        "mentions": 4
+      },
+      {
         "coin": "BTC",
         "mentions": 4
       },
       {
-        "coin": "SOL",
-        "mentions": 3
+        "coin": "LINK",
+        "mentions": 2
+      },
+      {
+        "coin": "Sui",
+        "mentions": 2
+      },
+      {
+        "coin": "Solana",
+        "mentions": 2
       },
       {
         "coin": "MATIC",
@@ -37,32 +49,20 @@
       {
         "coin": "Ethereum",
         "mentions": 2
-      },
-      {
-        "coin": "ETH",
-        "mentions": 2
-      },
-      {
-        "coin": "LINK",
-        "mentions": 2
-      },
-      {
-        "coin": "Solana",
-        "mentions": 1
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 33
+        "mentions": 32
       },
       {
         "topic": "pos",
-        "mentions": 24
+        "mentions": 22
       },
       {
         "topic": "sec",
-        "mentions": 13
+        "mentions": 12
       },
       {
         "topic": "etf",
@@ -73,16 +73,12 @@
         "mentions": 6
       },
       {
-        "topic": "staking",
-        "mentions": 3
-      },
-      {
         "topic": "defi",
         "mentions": 3
       },
       {
-        "topic": "wallet",
-        "mentions": 3
+        "topic": "staking",
+        "mentions": 2
       },
       {
         "topic": "miner",
@@ -91,10 +87,78 @@
       {
         "topic": "onchain",
         "mentions": 2
+      },
+      {
+        "topic": "wallet",
+        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "Cointelegraph",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-13T12:15:00+00:00",
+      "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "LINK",
+        "Sui"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-13T10:11:00+00:00",
+      "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai",
+        "sec"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-13T07:07:00+00:00",
+      "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+      "sentiment": {
+        "score": -5,
+        "normalized": -0.625,
+        "label": "bearish",
+        "positive_hits": [
+          "recover"
+        ],
+        "negative_hits": [
+          "exploit",
+          "stolen"
+        ]
+      },
+      "coins": [
+        "Solana",
+        "SOL"
+      ],
+      "topics": []
+    },
     {
       "source": "The Block",
       "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
@@ -1225,29 +1289,6 @@
       ]
     },
     {
-      "source": "Cointelegraph",
-      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-11T11:08:00+00:00",
-      "summary": "THORChain node operators could screen wallets linked to illicit activity without changing consensus rules, but doing so could reduce their rewards.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "LINK",
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "pos",
-        "wallet"
-      ]
-    },
-    {
       "source": "CoinDesk",
       "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
       "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
@@ -1295,29 +1336,6 @@
       ]
     },
     {
-      "source": "Cointelegraph",
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-11T10:02:35+00:00",
-      "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "secure"
-        ],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": [
-        "ai",
-        "exchange",
-        "exchanges",
-        "sec"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
       "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
@@ -1336,29 +1354,6 @@
       ],
       "topics": [
         "pos"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-11T09:14:53+00:00",
-      "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "pos",
-        "sec",
-        "staking"
       ]
     },
     {

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T23:51:53.927508+00:00",
+  "generated_at": "2026-12-13T12:37:05.224682+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.08,
+    "market_sentiment_score": -0.091,
     "label_distribution": {
       "neutral": 36,
-      "bearish": 23,
-      "bullish": 11
+      "bearish": 24,
+      "bullish": 10
     },
     "top_coins": [
       {
@@ -16,19 +16,31 @@
       },
       {
         "coin": "OP",
-        "mentions": 17
+        "mentions": 15
       },
       {
         "coin": "Near",
         "mentions": 7
       },
       {
+        "coin": "SOL",
+        "mentions": 4
+      },
+      {
         "coin": "BTC",
         "mentions": 4
       },
       {
-        "coin": "SOL",
-        "mentions": 3
+        "coin": "LINK",
+        "mentions": 2
+      },
+      {
+        "coin": "Sui",
+        "mentions": 2
+      },
+      {
+        "coin": "Solana",
+        "mentions": 2
       },
       {
         "coin": "MATIC",
@@ -37,32 +49,20 @@
       {
         "coin": "Ethereum",
         "mentions": 2
-      },
-      {
-        "coin": "ETH",
-        "mentions": 2
-      },
-      {
-        "coin": "LINK",
-        "mentions": 2
-      },
-      {
-        "coin": "Solana",
-        "mentions": 1
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 33
+        "mentions": 32
       },
       {
         "topic": "pos",
-        "mentions": 24
+        "mentions": 22
       },
       {
         "topic": "sec",
-        "mentions": 13
+        "mentions": 12
       },
       {
         "topic": "etf",
@@ -73,16 +73,12 @@
         "mentions": 6
       },
       {
-        "topic": "staking",
-        "mentions": 3
-      },
-      {
         "topic": "defi",
         "mentions": 3
       },
       {
-        "topic": "wallet",
-        "mentions": 3
+        "topic": "staking",
+        "mentions": 2
       },
       {
         "topic": "miner",
@@ -91,10 +87,78 @@
       {
         "topic": "onchain",
         "mentions": 2
+      },
+      {
+        "topic": "wallet",
+        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "Cointelegraph",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-13T12:15:00+00:00",
+      "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "LINK",
+        "Sui"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-13T10:11:00+00:00",
+      "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai",
+        "sec"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-13T07:07:00+00:00",
+      "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+      "sentiment": {
+        "score": -5,
+        "normalized": -0.625,
+        "label": "bearish",
+        "positive_hits": [
+          "recover"
+        ],
+        "negative_hits": [
+          "exploit",
+          "stolen"
+        ]
+      },
+      "coins": [
+        "Solana",
+        "SOL"
+      ],
+      "topics": []
+    },
     {
       "source": "The Block",
       "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
@@ -1114,71 +1178,6 @@
       "topics": [
         "pos",
         "testnet"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-      "published_at": "2026-12-11T12:37:49+00:00",
-      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "upgrade"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Near"
-      ],
-      "topics": [
-        "ai",
-        "mainnet",
-        "pos",
-        "testnet"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-      "published_at": "2026-12-11T12:15:38+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": []
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-      "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-11T11:52:08+00:00",
-      "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-      "sentiment": {
-        "score": -3,
-        "normalized": -0.375,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "stolen"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "sec"
       ]
     }
   ]
