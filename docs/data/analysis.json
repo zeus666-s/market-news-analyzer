@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T22:57:42.633430+00:00",
+  "generated_at": "2026-12-17T05:15:43.200850+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.011,
+    "market_sentiment_score": -0.002,
     "label_distribution": {
       "bearish": 19,
-      "neutral": 33,
-      "bullish": 18
+      "neutral": 31,
+      "bullish": 20
     },
     "top_coins": [
       {
@@ -16,7 +16,7 @@
       },
       {
         "coin": "OP",
-        "mentions": 18
+        "mentions": 20
       },
       {
         "coin": "Near",
@@ -24,10 +24,10 @@
       },
       {
         "coin": "ETH",
-        "mentions": 7
+        "mentions": 6
       },
       {
-        "coin": "SOL",
+        "coin": "BTC",
         "mentions": 3
       },
       {
@@ -39,26 +39,26 @@
         "mentions": 2
       },
       {
-        "coin": "BTC",
-        "mentions": 2
-      },
-      {
         "coin": "ALGO",
         "mentions": 2
       },
       {
         "coin": "Ethereum",
         "mentions": 2
+      },
+      {
+        "coin": "SOL",
+        "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 38
+        "mentions": 39
       },
       {
         "topic": "pos",
-        "mentions": 22
+        "mentions": 21
       },
       {
         "topic": "sec",
@@ -73,28 +73,115 @@
         "mentions": 4
       },
       {
+        "topic": "defi",
+        "mentions": 3
+      },
+      {
+        "topic": "lending",
+        "mentions": 3
+      },
+      {
+        "topic": "exchange",
+        "mentions": 3
+      },
+      {
         "topic": "cftc",
         "mentions": 3
       },
       {
         "topic": "dex",
         "mentions": 3
-      },
-      {
-        "topic": "lending",
-        "mentions": 2
-      },
-      {
-        "topic": "defi",
-        "mentions": 2
-      },
-      {
-        "topic": "fed",
-        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "The Block",
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "published_at": "2026-12-17T05:09:21+00:00",
+      "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "sued"
+        ]
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "published_at": "2026-12-17T04:35:00+00:00",
+      "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "falls"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC"
+      ],
+      "topics": [
+        "ai",
+        "pos"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-17T00:44:15+00:00",
+      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Near"
+      ],
+      "topics": [
+        "ai",
+        "defi",
+        "lending",
+        "sec"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-16T23:54:23+00:00",
+      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "trust"
+        ],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "exchange"
+      ]
+    },
     {
       "source": "The Block",
       "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
@@ -188,6 +275,29 @@
         "miners",
         "mining",
         "sec"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+      "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+      "published_at": "2026-12-16T21:30:12+00:00",
+      "summary": "&#9654;Bitcoin Magazine\n\nAlex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade\nGalaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives.\nThis post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "pos"
       ]
     },
     {
@@ -1088,115 +1198,6 @@
       "topics": [
         "sec",
         "usdt"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
-      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
-      "published_at": "2026-12-16T12:01:03+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "gains"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "pos"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
-      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
-      "published_at": "2026-12-16T11:05:11+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "risk"
-        ]
-      },
-      "coins": [],
-      "topics": [
-        "yield"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-      "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "summary": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "SOL",
-        "Chainlink",
-        "LINK",
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "dao"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
-      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
-      "published_at": "2026-12-16T10:45:46+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": []
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-16T10:26:07+00:00",
-      "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
-      "sentiment": {
-        "score": 3,
-        "normalized": 0.375,
-        "label": "bullish",
-        "positive_hits": [
-          "approval",
-          "upgrades"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "governance",
-        "pos",
-        "pow",
-        "zk"
       ]
     }
   ]
