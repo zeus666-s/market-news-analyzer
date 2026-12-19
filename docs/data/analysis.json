@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T04:35:07.750464+00:00",
+  "generated_at": "2026-12-19T13:56:29.644289+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.007,
+    "market_sentiment_score": 0.002,
     "label_distribution": {
       "bearish": 17,
       "bullish": 23,
@@ -16,10 +16,14 @@
       },
       {
         "coin": "OP",
-        "mentions": 20
+        "mentions": 22
       },
       {
         "coin": "ETH",
+        "mentions": 8
+      },
+      {
+        "coin": "BTC",
         "mentions": 6
       },
       {
@@ -31,12 +35,12 @@
         "mentions": 4
       },
       {
-        "coin": "BTC",
+        "coin": "Near",
         "mentions": 4
       },
       {
-        "coin": "Near",
-        "mentions": 4
+        "coin": "UNI",
+        "mentions": 3
       },
       {
         "coin": "Binance",
@@ -45,16 +49,12 @@
       {
         "coin": "Arbitrum",
         "mentions": 2
-      },
-      {
-        "coin": "ARB",
-        "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 39
+        "mentions": 38
       },
       {
         "topic": "pos",
@@ -65,16 +65,20 @@
         "mentions": 14
       },
       {
-        "topic": "exchange",
-        "mentions": 6
+        "topic": "wallet",
+        "mentions": 7
       },
       {
-        "topic": "wallet",
+        "topic": "exchange",
         "mentions": 6
       },
       {
         "topic": "stablecoin",
         "mentions": 4
+      },
+      {
+        "topic": "usdt",
+        "mentions": 3
       },
       {
         "topic": "defi",
@@ -87,14 +91,84 @@
       {
         "topic": "tokenization",
         "mentions": 2
-      },
-      {
-        "topic": "exchanges",
-        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "risky"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "ETH"
+      ],
+      "topics": [
+        "usdt"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published_at": "2026-12-19T12:39:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 3,
+        "normalized": 0.375,
+        "label": "bullish",
+        "positive_hits": [
+          "rally"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "ETH",
+        "OP"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "published_at": "2026-12-19T05:30:00+00:00",
+      "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": [
+          "drops"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "UNI",
+        "OP"
+      ],
+      "topics": [
+        "pos",
+        "wallet"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
@@ -1145,77 +1219,6 @@
       "coins": [],
       "topics": [
         "sec"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-      "published_at": "2026-12-18T05:40:00+00:00",
-      "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-      "sentiment": {
-        "score": -6,
-        "normalized": -0.75,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "bearish",
-          "fears",
-          "warns"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "Ethereum",
-        "ETH"
-      ],
-      "topics": [
-        "pos"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "published_at": "2026-12-18T05:30:56+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-      "published_at": "2026-12-18T04:44:13+00:00",
-      "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "upgrade"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "UNI",
-        "OP"
-      ],
-      "topics": [
-        "pos"
       ]
     }
   ]

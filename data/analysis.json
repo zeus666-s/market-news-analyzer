@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T04:35:07.750464+00:00",
+  "generated_at": "2026-12-19T13:56:29.644289+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.007,
+    "market_sentiment_score": 0.002,
     "label_distribution": {
       "bearish": 17,
       "bullish": 23,
@@ -16,10 +16,14 @@
       },
       {
         "coin": "OP",
-        "mentions": 20
+        "mentions": 22
       },
       {
         "coin": "ETH",
+        "mentions": 8
+      },
+      {
+        "coin": "BTC",
         "mentions": 6
       },
       {
@@ -31,12 +35,12 @@
         "mentions": 4
       },
       {
-        "coin": "BTC",
+        "coin": "Near",
         "mentions": 4
       },
       {
-        "coin": "Near",
-        "mentions": 4
+        "coin": "UNI",
+        "mentions": 3
       },
       {
         "coin": "Binance",
@@ -45,16 +49,12 @@
       {
         "coin": "Arbitrum",
         "mentions": 2
-      },
-      {
-        "coin": "ARB",
-        "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 39
+        "mentions": 38
       },
       {
         "topic": "pos",
@@ -65,16 +65,20 @@
         "mentions": 14
       },
       {
-        "topic": "exchange",
-        "mentions": 6
+        "topic": "wallet",
+        "mentions": 7
       },
       {
-        "topic": "wallet",
+        "topic": "exchange",
         "mentions": 6
       },
       {
         "topic": "stablecoin",
         "mentions": 4
+      },
+      {
+        "topic": "usdt",
+        "mentions": 3
       },
       {
         "topic": "defi",
@@ -87,14 +91,84 @@
       {
         "topic": "tokenization",
         "mentions": 2
-      },
-      {
-        "topic": "exchanges",
-        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "risky"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "ETH"
+      ],
+      "topics": [
+        "usdt"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published_at": "2026-12-19T12:39:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 3,
+        "normalized": 0.375,
+        "label": "bullish",
+        "positive_hits": [
+          "rally"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "ETH",
+        "OP"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "published_at": "2026-12-19T05:30:00+00:00",
+      "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": [
+          "drops"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "UNI",
+        "OP"
+      ],
+      "topics": [
+        "pos",
+        "wallet"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
@@ -1440,30 +1514,6 @@
       ]
     },
     {
-      "source": "The Block",
-      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-      "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-      "published_at": "2026-12-17T20:22:00+00:00",
-      "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
-      "sentiment": {
-        "score": -6,
-        "normalized": -0.75,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "bearish",
-          "concerns",
-          "fears"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "pos"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
       "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
@@ -1606,46 +1656,6 @@
       "topics": [
         "ai",
         "tokenization"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "published_at": "2026-12-17T12:22:17+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 3,
-        "normalized": 0.375,
-        "label": "bullish",
-        "positive_hits": [
-          "bullish"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": []
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-      "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-      "published_at": "2026-12-17T11:06:15+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai"
       ]
     }
   ]
