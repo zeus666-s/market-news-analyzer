@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T14:11:06.236999+00:00",
+  "generated_at": "2026-12-20T19:51:52.115947+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": 0.014,
+    "market_sentiment_score": 0.002,
     "label_distribution": {
-      "bearish": 17,
-      "neutral": 29,
-      "bullish": 24
+      "neutral": 28,
+      "bearish": 19,
+      "bullish": 23
     },
     "top_coins": [
       {
         "coin": "Bitcoin",
-        "mentions": 29
+        "mentions": 31
       },
       {
         "coin": "OP",
@@ -27,12 +27,16 @@
         "mentions": 6
       },
       {
-        "coin": "Near",
+        "coin": "BTC",
         "mentions": 5
       },
       {
-        "coin": "BTC",
-        "mentions": 5
+        "coin": "Near",
+        "mentions": 4
+      },
+      {
+        "coin": "Binance",
+        "mentions": 3
       },
       {
         "coin": "Arbitrum",
@@ -45,28 +49,24 @@
       {
         "coin": "Tron",
         "mentions": 3
-      },
-      {
-        "coin": "UNI",
-        "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 36
+        "mentions": 37
       },
       {
         "topic": "pos",
-        "mentions": 22
+        "mentions": 23
       },
       {
         "topic": "sec",
-        "mentions": 14
+        "mentions": 13
       },
       {
         "topic": "wallet",
-        "mentions": 10
+        "mentions": 11
       },
       {
         "topic": "exchange",
@@ -74,27 +74,119 @@
       },
       {
         "topic": "stablecoin",
-        "mentions": 4
+        "mentions": 5
+      },
+      {
+        "topic": "bridge",
+        "mentions": 2
       },
       {
         "topic": "defi",
-        "mentions": 3
+        "mentions": 2
       },
       {
         "topic": "usdt",
         "mentions": 2
       },
       {
-        "topic": "dai",
-        "mentions": 1
-      },
-      {
-        "topic": "regulation",
+        "topic": "cross-chain",
         "mentions": 1
       }
     ]
   },
   "articles": [
+    {
+      "source": "Cointelegraph",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-20T19:00:00+00:00",
+      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "published_at": "2026-12-20T18:12:08+00:00",
+      "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": [
+          "risk",
+          "warns"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "pos",
+        "wallet"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "published_at": "2026-12-20T15:01:04+00:00",
+      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+      "sentiment": {
+        "score": -3,
+        "normalized": -0.375,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "stolen"
+        ]
+      },
+      "coins": [
+        "Binance"
+      ],
+      "topics": [
+        "ai",
+        "bridge",
+        "cross-chain",
+        "exchange",
+        "stablecoin"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "published_at": "2026-12-20T14:53:50+00:00",
+      "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "cftc",
+        "sec"
+      ]
+    },
     {
       "source": "Cointelegraph",
       "title": "How the fight against financial crime is helping criminals",
@@ -1133,97 +1225,6 @@
       "topics": [
         "ai",
         "pos"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-      "published_at": "2026-12-18T13:07:43+00:00",
-      "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "pos"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "published_at": "2026-12-18T12:55:58+00:00",
-      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "loss"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "published_at": "2026-12-18T12:22:40+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "gain"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-18T12:00:07+00:00",
-      "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-      "sentiment": {
-        "score": -4,
-        "normalized": -0.5,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "liquidation",
-          "sell-off"
-        ]
-      },
-      "coins": [
-        "Ethereum",
-        "ETH",
-        "Arbitrum",
-        "ARB"
-      ],
-      "topics": [
-        "ai"
       ]
     }
   ]
