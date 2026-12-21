@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T23:12:16.407187+00:00",
+  "generated_at": "2026-12-21T04:50:19.383942+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.004,
+    "market_sentiment_score": 0.0,
     "label_distribution": {
-      "neutral": 26,
-      "bullish": 24,
-      "bearish": 20
+      "neutral": 28,
+      "bearish": 19,
+      "bullish": 23
     },
     "top_coins": [
       {
         "coin": "Bitcoin",
-        "mentions": 30
+        "mentions": 32
       },
       {
         "coin": "OP",
@@ -20,19 +20,19 @@
       },
       {
         "coin": "ETH",
-        "mentions": 8
+        "mentions": 7
       },
       {
         "coin": "Ethereum",
-        "mentions": 6
-      },
-      {
-        "coin": "Near",
-        "mentions": 4
+        "mentions": 5
       },
       {
         "coin": "BTC",
         "mentions": 4
+      },
+      {
+        "coin": "Near",
+        "mentions": 3
       },
       {
         "coin": "Binance",
@@ -40,21 +40,21 @@
       },
       {
         "coin": "Arbitrum",
-        "mentions": 3
+        "mentions": 2
       },
       {
         "coin": "ARB",
-        "mentions": 3
+        "mentions": 2
       },
       {
-        "coin": "Tron",
-        "mentions": 3
+        "coin": "UNI",
+        "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 36
+        "mentions": 35
       },
       {
         "topic": "pos",
@@ -62,7 +62,7 @@
       },
       {
         "topic": "sec",
-        "mentions": 13
+        "mentions": 14
       },
       {
         "topic": "wallet",
@@ -81,20 +81,83 @@
         "mentions": 3
       },
       {
+        "topic": "pow",
+        "mentions": 2
+      },
+      {
         "topic": "cftc",
         "mentions": 2
       },
       {
         "topic": "tokenization",
         "mentions": 2
-      },
-      {
-        "topic": "defi",
-        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "Cointelegraph",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-21T03:52:03+00:00",
+      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-21T01:32:03+00:00",
+      "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+      "sentiment": {
+        "score": -3,
+        "normalized": -0.375,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "risks",
+          "warned",
+          "warns"
+        ]
+      },
+      "coins": [],
+      "topics": [
+        "ai",
+        "pow",
+        "sec"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "published_at": "2026-12-21T00:22:02+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "ADA"
+      ],
+      "topics": []
+    },
     {
       "source": "CoinDesk",
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -1251,29 +1314,6 @@
       ]
     },
     {
-      "source": "Cointelegraph",
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-18T13:51:47+00:00",
-      "summary": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "failed"
-        ]
-      },
-      "coins": [
-        "Tron",
-        "Near"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
       "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
@@ -1354,32 +1394,6 @@
       },
       "coins": [
         "Bitcoin"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-18T12:00:07+00:00",
-      "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-      "sentiment": {
-        "score": -4,
-        "normalized": -0.5,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "liquidation",
-          "sell-off"
-        ]
-      },
-      "coins": [
-        "Ethereum",
-        "ETH",
-        "Arbitrum",
-        "ARB"
       ],
       "topics": [
         "ai"
@@ -1634,26 +1648,6 @@
         "UNI"
       ],
       "topics": []
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-      "published_at": "2026-12-17T16:11:38+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "trust"
-        ],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": [
-        "ai"
-      ]
     }
   ]
 }
