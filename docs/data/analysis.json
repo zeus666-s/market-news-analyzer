@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T23:59:13.642254+00:00",
+  "generated_at": "2026-12-25T05:44:52.972851+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": 0.016,
+    "market_sentiment_score": 0.009,
     "label_distribution": {
       "bullish": 23,
-      "neutral": 32,
-      "bearish": 15
+      "bearish": 16,
+      "neutral": 31
     },
     "top_coins": [
       {
         "coin": "Bitcoin",
-        "mentions": 32
+        "mentions": 31
       },
       {
         "coin": "OP",
@@ -62,7 +62,7 @@
       },
       {
         "topic": "sec",
-        "mentions": 7
+        "mentions": 8
       },
       {
         "topic": "etf",
@@ -81,20 +81,61 @@
         "mentions": 4
       },
       {
-        "topic": "regulation",
-        "mentions": 4
-      },
-      {
-        "topic": "cftc",
+        "topic": "tokenization",
         "mentions": 3
       },
       {
-        "topic": "inflation",
+        "topic": "regulation",
+        "mentions": 3
+      },
+      {
+        "topic": "cftc",
         "mentions": 3
       }
     ]
   },
   "articles": [
+    {
+      "source": "The Block",
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "published_at": "2026-12-25T02:01:02+00:00",
+      "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "gains"
+        ],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai",
+        "tokenization"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "6 of the biggest crypto security questions this year",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-25T01:49:00+00:00",
+      "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+      "sentiment": {
+        "score": -3,
+        "normalized": -0.375,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "stolen"
+        ]
+      },
+      "coins": [],
+      "topics": [
+        "sec"
+      ]
+    },
     {
       "source": "The Block",
       "title": "The year in data: 5 charts that show how crypto changed in 2026",
@@ -368,29 +409,6 @@
         "regulation",
         "regulatory",
         "stablecoin"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-24T13:25:01+00:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "dai",
-        "defi",
-        "regulation"
       ]
     },
     {
@@ -1186,27 +1204,6 @@
       "topics": [
         "ai"
       ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "published_at": "2026-12-23T12:09:01+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "falls"
-        ]
-      },
-      "coins": [
-        "Binance",
-        "XRP"
-      ],
-      "topics": []
     }
   ]
 }
