@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-26T14:46:21.143319+00:00",
+  "generated_at": "2026-12-26T19:59:01.571026+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": 0.002,
+    "market_sentiment_score": 0.0,
     "label_distribution": {
-      "neutral": 30,
-      "bearish": 17,
+      "neutral": 31,
+      "bearish": 16,
       "bullish": 23
     },
     "top_coins": [
       {
         "coin": "Bitcoin",
-        "mentions": 35
+        "mentions": 32
       },
       {
         "coin": "OP",
-        "mentions": 21
+        "mentions": 18
       },
       {
         "coin": "ETH",
@@ -31,6 +31,10 @@
         "mentions": 4
       },
       {
+        "coin": "XRP",
+        "mentions": 3
+      },
+      {
         "coin": "Near",
         "mentions": 3
       },
@@ -39,45 +43,45 @@
         "mentions": 3
       },
       {
-        "coin": "LINK",
+        "coin": "Binance",
         "mentions": 2
       },
       {
-        "coin": "XRP",
+        "coin": "Ripple",
         "mentions": 2
-      },
-      {
-        "coin": "BTC",
-        "mentions": 1
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 31
+        "mentions": 30
       },
       {
         "topic": "pos",
-        "mentions": 17
+        "mentions": 16
       },
       {
         "topic": "sec",
         "mentions": 12
       },
       {
+        "topic": "fed",
+        "mentions": 6
+      },
+      {
         "topic": "etf",
         "mentions": 6
       },
       {
-        "topic": "fed",
+        "topic": "regulation",
         "mentions": 5
       },
       {
-        "topic": "defi",
+        "topic": "stablecoin",
         "mentions": 4
       },
       {
-        "topic": "regulation",
+        "topic": "defi",
         "mentions": 4
       },
       {
@@ -85,16 +89,136 @@
         "mentions": 4
       },
       {
-        "topic": "mining",
-        "mentions": 3
-      },
-      {
-        "topic": "stablecoin",
-        "mentions": 3
+        "topic": "onchain",
+        "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "The Block",
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "published_at": "2026-12-26T19:09:56+00:00",
+      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "ETH",
+        "Binance"
+      ],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "published_at": "2026-12-26T18:12:39+00:00",
+      "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+      "sentiment": {
+        "score": -7,
+        "normalized": -0.875,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "hack",
+          "loses",
+          "theft"
+        ]
+      },
+      "coins": [
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "onchain"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-26T18:00:00+00:00",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai",
+        "pow",
+        "regulation",
+        "stablecoin"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "published_at": "2026-12-26T17:30:00+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 3,
+        "normalized": 0.375,
+        "label": "bullish",
+        "positive_hits": [
+          "rally"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": []
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "published_at": "2026-12-26T17:01:03+00:00",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Ripple",
+        "XRP"
+      ],
+      "topics": [
+        "fed"
+      ]
+    },
+    {
+      "source": "Decrypt",
+      "title": "Every AI Tool You Need in 2027",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "published_at": "2026-12-26T15:01:03+00:00",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "ai"
+      ]
+    },
     {
       "source": "CoinDesk",
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
@@ -1011,26 +1135,6 @@
       ]
     },
     {
-      "source": "Cointelegraph",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-24T09:08:08+00:00",
-      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "fears"
-        ]
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": []
-    },
-    {
       "source": "The Block",
       "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
       "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
@@ -1091,27 +1195,6 @@
         "ai",
         "miner",
         "miners"
-      ]
-    },
-    {
-      "source": "CoinDesk",
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "published_at": "2026-12-24T05:59:43+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "pos"
       ]
     },
     {
@@ -1548,95 +1631,6 @@
       "topics": [
         "ai",
         "pos"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-      "published_at": "2026-12-23T07:31:47+00:00",
-      "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "risks",
-          "warned"
-        ]
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-      "published_at": "2026-12-23T06:00:00+00:00",
-      "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "ai",
-        "onchain"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "Five of the Best-Performing Crypto Stocks of 2026",
-      "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-      "published_at": "2026-12-22T19:01:02+00:00",
-      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "gains"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "mining"
-      ]
-    },
-    {
-      "source": "Decrypt",
-      "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-      "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-      "published_at": "2026-12-22T17:01:03+00:00",
-      "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "ETH",
-        "OP"
-      ],
-      "topics": [
-        "ai"
       ]
     }
   ]
