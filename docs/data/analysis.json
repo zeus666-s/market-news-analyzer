@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T05:00:39.129968+00:00",
+  "generated_at": "2026-12-27T15:11:49.400371+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.002,
+    "market_sentiment_score": -0.005,
     "label_distribution": {
-      "neutral": 32,
-      "bearish": 16,
-      "bullish": 22
+      "neutral": 33,
+      "bullish": 21,
+      "bearish": 16
     },
     "top_coins": [
       {
@@ -16,14 +16,14 @@
       },
       {
         "coin": "OP",
-        "mentions": 19
-      },
-      {
-        "coin": "ETH",
-        "mentions": 7
+        "mentions": 18
       },
       {
         "coin": "SOL",
+        "mentions": 7
+      },
+      {
+        "coin": "ETH",
         "mentions": 6
       },
       {
@@ -58,15 +58,11 @@
       },
       {
         "topic": "pos",
-        "mentions": 17
+        "mentions": 16
       },
       {
         "topic": "sec",
         "mentions": 12
-      },
-      {
-        "topic": "fed",
-        "mentions": 6
       },
       {
         "topic": "etf",
@@ -77,24 +73,88 @@
         "mentions": 5
       },
       {
-        "topic": "stablecoin",
-        "mentions": 4
+        "topic": "fed",
+        "mentions": 5
       },
       {
         "topic": "defi",
         "mentions": 4
       },
       {
-        "topic": "wallet",
-        "mentions": 4
+        "topic": "stablecoin",
+        "mentions": 3
       },
       {
-        "topic": "onchain",
+        "topic": "wallet",
+        "mentions": 3
+      },
+      {
+        "topic": "regulatory",
         "mentions": 2
       }
     ]
   },
   "articles": [
+    {
+      "source": "Decrypt",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "published_at": "2026-12-27T15:01:03+00:00",
+      "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [],
+      "topics": [
+        "regulatory"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "SOL"
+      ],
+      "topics": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-27T12:00:00+00:00",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+      "sentiment": {
+        "score": 2,
+        "normalized": 0.25,
+        "label": "bullish",
+        "positive_hits": [
+          "adoption"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
     {
       "source": "The Block",
       "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
@@ -1108,74 +1168,6 @@
       ],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-24T12:24:16+00:00",
-      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "sentiment": {
-        "score": 1,
-        "normalized": 0.125,
-        "label": "bullish",
-        "positive_hits": [
-          "launched"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "ETH"
-      ],
-      "topics": [
-        "wallet"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-24T10:56:22+00:00",
-      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": [
-        "fed",
-        "regulatory",
-        "stablecoin"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "published_at": "2026-12-24T08:25:11+00:00",
-      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-      "sentiment": {
-        "score": 2,
-        "normalized": 0.25,
-        "label": "bullish",
-        "positive_hits": [
-          "partnership"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "FIL"
-      ],
-      "topics": [
-        "etf",
-        "tokenization"
       ]
     }
   ]
