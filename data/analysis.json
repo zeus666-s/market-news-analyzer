@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T21:54:40.551316+00:00",
+  "generated_at": "2026-12-31T05:42:15.268157+00:00",
   "article_count": 70,
   "summary": {
     "market_sentiment_label": "neutral",
-    "market_sentiment_score": -0.084,
+    "market_sentiment_score": -0.079,
     "label_distribution": {
-      "neutral": 31,
-      "bullish": 14,
-      "bearish": 25
+      "bearish": 26,
+      "neutral": 28,
+      "bullish": 16
     },
     "top_coins": [
       {
@@ -16,27 +16,31 @@
       },
       {
         "coin": "OP",
-        "mentions": 21
+        "mentions": 22
       },
       {
         "coin": "ETH",
-        "mentions": 9
+        "mentions": 11
       },
       {
         "coin": "SOL",
+        "mentions": 8
+      },
+      {
+        "coin": "Ethereum",
         "mentions": 7
       },
       {
         "coin": "Near",
-        "mentions": 6
-      },
-      {
-        "coin": "Ethereum",
         "mentions": 5
       },
       {
         "coin": "Solana",
         "mentions": 4
+      },
+      {
+        "coin": "BTC",
+        "mentions": 2
       },
       {
         "coin": "Dogecoin",
@@ -45,16 +49,12 @@
       {
         "coin": "DOGE",
         "mentions": 2
-      },
-      {
-        "coin": "BTC",
-        "mentions": 2
       }
     ],
     "top_topics": [
       {
         "topic": "ai",
-        "mentions": 28
+        "mentions": 30
       },
       {
         "topic": "pos",
@@ -62,39 +62,273 @@
       },
       {
         "topic": "sec",
-        "mentions": 8
-      },
-      {
-        "topic": "exchange",
-        "mentions": 8
-      },
-      {
-        "topic": "mining",
-        "mentions": 6
+        "mentions": 11
       },
       {
         "topic": "fed",
-        "mentions": 5
+        "mentions": 7
+      },
+      {
+        "topic": "exchange",
+        "mentions": 7
       },
       {
         "topic": "stablecoin",
-        "mentions": 5
+        "mentions": 6
       },
       {
         "topic": "etf",
         "mentions": 4
       },
       {
-        "topic": "cex",
+        "topic": "cftc",
         "mentions": 4
       },
       {
-        "topic": "cftc",
+        "topic": "futures",
+        "mentions": 4
+      },
+      {
+        "topic": "mining",
         "mentions": 4
       }
     ]
   },
   "articles": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-31T05:09:07+00:00",
+      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "warning"
+        ]
+      },
+      "coins": [
+        "Bitcoin",
+        "SOL",
+        "OP"
+      ],
+      "topics": [
+        "pos",
+        "sec",
+        "wallet"
+      ]
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "published_at": "2026-12-31T04:39:51+00:00",
+      "summary": "",
+      "sentiment": {
+        "score": 0,
+        "normalized": 0.0,
+        "label": "neutral",
+        "positive_hits": [],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": []
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-31T02:14:05+00:00",
+      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "sentiment": {
+        "score": 3,
+        "normalized": 0.375,
+        "label": "bullish",
+        "positive_hits": [
+          "rally"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "BTC",
+        "OP"
+      ],
+      "topics": [
+        "fed",
+        "sec"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-30T23:26:58+00:00",
+      "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+      "sentiment": {
+        "score": -2,
+        "normalized": -0.25,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "risk",
+          "warning"
+        ]
+      },
+      "coins": [
+        "Ethereum",
+        "ETH",
+        "ALGO"
+      ],
+      "topics": [
+        "ai",
+        "validator"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+      "published_at": "2026-12-30T22:36:25+00:00",
+      "summary": "Bitcoin Magazine\n\nBitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally\nThe bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower.\nThis post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "sentiment": {
+        "score": 3,
+        "normalized": 0.375,
+        "label": "bullish",
+        "positive_hits": [
+          "rally"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "fed",
+        "pos"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "published_at": "2026-12-30T22:34:33+00:00",
+      "summary": "Bitcoin Magazine\n\nWaystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade\nWaystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details.\nThis post Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Micah Z...",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "pos",
+        "sec"
+      ]
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+      "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+      "published_at": "2026-12-30T22:32:39+00:00",
+      "summary": "Bitcoin Magazine\n\nNSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s\nThe NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures.\nThis post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin&#8217;s first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "warning"
+        ]
+      },
+      "coins": [
+        "Bitcoin"
+      ],
+      "topics": [
+        "pos"
+      ]
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+      "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+      "published_at": "2026-12-30T22:31:02+00:00",
+      "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+      "sentiment": {
+        "score": 3,
+        "normalized": 0.375,
+        "label": "bullish",
+        "positive_hits": [
+          "adoption",
+          "recovery"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Bitcoin",
+        "OP"
+      ],
+      "topics": [
+        "sec",
+        "stablecoin"
+      ]
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "2026-12-30T22:11:27+00:00",
+      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+      "sentiment": {
+        "score": -1,
+        "normalized": -0.125,
+        "label": "bearish",
+        "positive_hits": [],
+        "negative_hits": [
+          "concerns"
+        ]
+      },
+      "coins": [],
+      "topics": []
+    },
+    {
+      "source": "The Block",
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "published_at": "2026-12-30T22:00:42+00:00",
+      "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+      "sentiment": {
+        "score": 1,
+        "normalized": 0.125,
+        "label": "bullish",
+        "positive_hits": [
+          "upgrade"
+        ],
+        "negative_hits": []
+      },
+      "coins": [
+        "Ethereum",
+        "ETH",
+        "OP"
+      ],
+      "topics": [
+        "ai",
+        "sec",
+        "wallet"
+      ]
+    },
     {
       "source": "Cointelegraph",
       "title": "Fed officials float larger rate hikes as inflation progress stalls",
@@ -709,29 +943,6 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-30T13:20:30+00:00",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "ai",
-        "dai",
-        "defi",
-        "regulation"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
       "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
       "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published_at": "2026-12-30T13:07:52+00:00",
@@ -858,54 +1069,6 @@
       ]
     },
     {
-      "source": "Cointelegraph",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-      "sentiment": {
-        "score": 4,
-        "normalized": 0.5,
-        "label": "bullish",
-        "positive_hits": [
-          "adoption",
-          "institutional"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "sec"
-      ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-30T10:25:56+00:00",
-      "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-      "sentiment": {
-        "score": -2,
-        "normalized": -0.25,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "selling",
-          "weak"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "Binance",
-        "Near",
-        "OP"
-      ],
-      "topics": []
-    },
-    {
       "source": "CoinDesk",
       "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
       "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
@@ -944,26 +1107,6 @@
       "topics": [
         "ai"
       ]
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "2026-12-30T10:01:06+00:00",
-      "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-      "sentiment": {
-        "score": -3,
-        "normalized": -0.375,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "exploit"
-        ]
-      },
-      "coins": [
-        "OP"
-      ],
-      "topics": []
     },
     {
       "source": "CoinDesk",
@@ -1258,24 +1401,6 @@
       ]
     },
     {
-      "source": "CoinDesk",
-      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-      "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-      "published_at": "2026-12-29T19:11:41+00:00",
-      "summary": "",
-      "sentiment": {
-        "score": 2,
-        "normalized": 0.25,
-        "label": "bullish",
-        "positive_hits": [
-          "approval"
-        ],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": []
-    },
-    {
       "source": "The Block",
       "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
       "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
@@ -1416,76 +1541,6 @@
       ]
     },
     {
-      "source": "Bitcoin Magazine",
-      "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-      "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-      "published_at": "2026-12-29T14:15:00+00:00",
-      "summary": "Bitcoin Magazine\n\nVietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline\nVietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors.\nThis post Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "cex",
-        "exchange",
-        "pos"
-      ]
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-      "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-      "published_at": "2026-12-29T13:45:00+00:00",
-      "summary": "Bitcoin Magazine\n\nPutin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years\nPutin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027.\nThis post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin",
-        "OP"
-      ],
-      "topics": [
-        "miner",
-        "miners",
-        "mining",
-        "pos"
-      ]
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-      "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-      "published_at": "2026-12-29T13:15:00+00:00",
-      "summary": "Bitcoin Magazine\n\nKazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve\nKazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading capped electricity prices for mined coins.\nThis post Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-      "sentiment": {
-        "score": 3,
-        "normalized": 0.375,
-        "label": "bullish",
-        "positive_hits": [
-          "approved",
-          "launches"
-        ],
-        "negative_hits": []
-      },
-      "coins": [
-        "Bitcoin"
-      ],
-      "topics": [
-        "mining",
-        "pos"
-      ]
-    },
-    {
       "source": "Decrypt",
       "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
       "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
@@ -1604,46 +1659,6 @@
       "topics": [
         "cex",
         "exchange"
-      ]
-    },
-    {
-      "source": "The Block",
-      "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-      "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-      "published_at": "2026-12-28T15:58:28+00:00",
-      "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-      "sentiment": {
-        "score": -1,
-        "normalized": -0.125,
-        "label": "bearish",
-        "positive_hits": [],
-        "negative_hits": [
-          "sell"
-        ]
-      },
-      "coins": [
-        "Bitcoin",
-        "BTC"
-      ],
-      "topics": []
-    },
-    {
-      "source": "The Block",
-      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-      "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-      "published_at": "2026-12-28T09:51:23+00:00",
-      "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-      "sentiment": {
-        "score": 0,
-        "normalized": 0.0,
-        "label": "neutral",
-        "positive_hits": [],
-        "negative_hits": []
-      },
-      "coins": [],
-      "topics": [
-        "pos",
-        "sec"
       ]
     }
   ]
